@@ -7,8 +7,9 @@ To log sensor data with date and time
 To maintain historical records for analysis
 To understand real-time data handling using embedded systems
 # Circuit
-Screenshot 2026-03-01 104040
-Tools & Technologies
+<img width="799" height="458" alt="image" src="https://github.com/user-attachments/assets/5d4a970e-ca0b-49f1-99ad-75070b82bcda" />
+
+# Tools & Technologies
 Keil µVision IDE
 Embedded C
 Microcontroller (LPC2148)
